@@ -1,0 +1,29 @@
+
+
+
+# Ambientes virtuais
+venv/
+.env
+*.env
+
+# Cache e arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Logs
+*.log
+
+# Configurações do sistema
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Arquivos de build
+build/
+dist/
+*.egg-info/
