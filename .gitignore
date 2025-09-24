@@ -26,4 +26,4 @@ __pycache__/
 # Arquivos de build
 build/
 dist/
-*.egg-info/
+*.egg-info/outputs/debug_rendered.html
